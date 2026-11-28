@@ -13,7 +13,6 @@
 - **Адаптивность:** корректное отображение на десктопе, планшете и смартфоне (от `320px`).
 
 ## Скриншоты
-<img width="1365" height="679" alt="Снимок экрана 2026-11-28 201245" src="https://github.com/user-attachments/assets/d388216e-7609-4133-ae96-d7b3c4f43f03" />
 <img width="1355" height="634" alt="Снимок экрана 2026-11-28 210915" src="https://github.com/user-attachments/assets/9d2501a0-5cc7-4b9f-a6c8-8d5994552d26" />
 <img width="1350" height="631" alt="Снимок экрана 2026-11-28 210927" src="https://github.com/user-attachments/assets/fa9fb356-c788-403f-91bc-bb37696a175b" />
 <img width="1348" height="628" alt="Снимок экрана 2026-11-28 210937" src="https://github.com/user-attachments/assets/fd7700c4-73c5-4959-ac3a-d6d9d7e8f4f6" />
